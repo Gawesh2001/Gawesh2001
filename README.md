@@ -6,10 +6,9 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/tharunethu-gampola-4219a2296)
-[![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=ffffff)](https://www.instagram.com/tharunethu_03/profilecard/?igsh=cmtzZDhvN2RyMWNi)
-[![Pinterest](https://img.shields.io/badge/Pinterest-000000?style=flat-square&logo=pinterest&logoColor=ffffff)](https://www.pinterest.com/cxlx03)
-[![Behance](https://img.shields.io/badge/Behance-000000?style=flat-square&logo=behance&logoColor=ffffff)](https://www.behance.net/tharunegampola1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/gawesh-oshadha-5b6a32299/)
+[![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=ffffff)](https://www.instagram.com/im_gawesh_/?hl=en)
+
 
 <br/>
 
