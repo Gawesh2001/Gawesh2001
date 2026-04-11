@@ -1,5 +1,5 @@
 
-<img src="https://i.imgur.com/8QfZ5lR.jpg" width="100%" />
+<img src="[https://i.imgur.com/8QfZ5lR.jpg](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fgifs.alphacoders.com%2Fgifs%2Fview%2F222341&ved=0CBUQjRxqFwoTCMjpqa2E5ZMDFQAAAAAdAAAAABAj&opi=89978449)" width="100%" />
 <div align="center">
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&size=24&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%7C+Flutter+%7C+FastAPI;Building+Smart+Systems+%26+AI+Apps;Turning+Ideas+into+Real+Products;Code.+Build.+Scale.)
