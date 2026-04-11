@@ -1,5 +1,5 @@
 
-<img src="https://media.giphy.com/media/3lvqNXheb679S/giphy.gif" width="250"/>
+<img src="https://media.giphy.com/media/3lvqNXheb679S/giphngcngcy.gif" width="250"/>
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&size=24&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%7C+Flutter+%7C+FastAPI;Building+Smart+Systems+%26+AI+Apps;Turning+Ideas+into+Real+Products;Code.+Build.+Scale.)
 
