@@ -1,5 +1,5 @@
-<img src="https://github.com/user-attachments/assets/ironman-banner-placeholder" width="100%" alt="ironman" />
 
+<img src="https://i.imgur.com/8QfZ5lR.jpg" width="100%" />
 <div align="center">
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&size=24&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%7C+Flutter+%7C+FastAPI;Building+Smart+Systems+%26+AI+Apps;Turning+Ideas+into+Real+Products;Code.+Build.+Scale.)
