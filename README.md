@@ -1,5 +1,39 @@
-# 💫 About Me:
-👋 Hello, I’m Gawesh Oshadha! I'm a passionate Software Engineering Student with hands-on experience in Flutter and Firebase for mobile development and a strong interest in building innovative solutions. Currently, I'm focused on creating seamless, functional, and engaging user experiences through mobile applications.<br><br>🔧 Currently developing an Event Management System app using Flutter and Firebase.<br>🚀 Working on a Package-Delivering Drone Project for a campus assignment.<br>💻 Skilled in Git, GitHub, and other version control tools for collaborative, clean, and efficient code management.<br><br>What I Do:<br><br>Mobile Development: Proficient in Flutter, crafting user-friendly apps with intuitive UI/UX.<br>Backend & Cloud: Integrating Firebase Authentication and Firestore for real-time data and secure user experiences.<br>Collaborative Projects: Interested in open-source contributions and always excited to learn from the community.<br><br>💻My languages are: C# HTML5 CSS3 JavaScript Flutter Java MySQL<br><br>🎨 Design Tools: Figma Adobe Photoshop Canva<br><br>🌱 Always eager to grow and dive into new technologies and projects. Let's connect!
+<img src="https://github.com/user-attachments/assets/ironman-banner-placeholder" width="100%" alt="ironman" />
+
+<div align="center">
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&size=24&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%7C+Flutter+%7C+FastAPI;Building+Smart+Systems+%26+AI+Apps;Turning+Ideas+into+Real+Products;Code.+Build.+Scale.)
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logoColor=ffffff&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMGgtMTkuNUMxLjIzNSAwIDAgMS4yMiAwIDIuNzI3djE4LjU0NkMwIDIyLjc4IDEuMjM1IDI0IDIuNzI1IDI0aDE5LjVDMjMuNzY2IDI0IDI0IDIyLjc4IDI0IDIxLjI3M1YyLjcyN0MyNCAuMjIgMjMuNzY1IDAgMjIuMjI1IDB6Ii8+PC9zdmc+)](YOUR_LINKEDIN)
+[![Instagram](https://img.shields.io/badge/Instagram-000000?style=flat-square&logo=instagram&logoColor=ffffff)](YOUR_INSTAGRAM)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=google-chrome&logoColor=ffffff)](YOUR_PORTFOLIO)
+
+<br/>
+
+</div>
+
+---
+
+## ⚡ About Me
+
+- 🚀 Building **Full Stack Systems** (React + FastAPI + Firebase)
+- 🤖 Working on **AI Assistant (Local LLM + RAG)**
+- 🏛️ Developing **GN Platform (Government Digital System)**
+- 💼 Running a **Software Business (POS + Management Systems)**
+- 🎯 Focused on **real-world scalable products**
+
+---
+
+## 🧰 Tech Stack
+
+```text
+Frontend   : React, Flutter, HTML, CSS, GSAP
+Backend    : Node.js, Express, FastAPI
+Database   : Firebase, MongoDB
+AI / ML    : Ollama, RAG, Local LLMs
+Tools      : Git, Vercel, Render, Postman
 
 
 ## 🌐 Socials:
