@@ -26,7 +26,6 @@
 - 🚀 Full Stack Developer (React, Flutter, FastAPI)
 - 🤖 Building AI-powered systems (Local LLM + RAG)
 - 🏛️ Creator of GN Platform (Government Service System)
-- 💼 Running a software business (POS & Management Systems)
 - 🎯 Focused on real-world, scalable applications
 
 ---
