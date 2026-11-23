@@ -12,8 +12,7 @@
 
 <br/>
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=FFD700&icon_color=FFD700&text_color=ffffff)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=FFD700&text_color=ffffff)
+
 
 <br/>
 
